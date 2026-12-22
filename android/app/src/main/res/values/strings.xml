@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Subline</string>
+    <string name="qs_tile_label">Subline</string>
+    <string name="qs_tile_subtitle_on">Live Captions ON</string>
+    <string name="qs_tile_subtitle_off">Off</string>
+
+    <string name="notification_channel_name">Subline Live Captions</string>
+    <string name="notification_channel_desc">Keeps microphone capture and transparent floating captions running over other apps.</string>
+    <string name="notification_title">Subline Overlay Active</string>
+    <string name="notification_text">Translating live speech in a transparent floating window.</string>
+
+    <string name="action_launch_overlay">Overlay</string>
+    <string name="action_stop_overlay">Stop Overlay</string>
+    <string name="action_pin_qs_tile">Pin Tile</string>
+    <string name="action_settings">Cài đặt</string>
+    <string name="action_paste">Dán</string>
+    <string name="action_save_settings">Lưu cài đặt</string>
+    <string name="action_grant_permissions">Grant Required Permissions</string>
+
+    <string name="settings_title">Cài đặt API &amp; Model (Lưu trên máy)</string>
+    <string name="settings_desc">Kết nối trực tiếp tới Gemini Live API, không cần server. Chỉ cần dán một lần.</string>
+    <string name="settings_api_key_label">Gemini API Key</string>
+    <string name="settings_model_label">Tên Model (vd: gemini-4-live, gemini-2.5-flash-native-audio-preview-12-2025)</string>
+
+    <string name="perm_title">Enable Floating Live Captions</string>
+    <string name="perm_subtitle">Subline needs microphone access, overlay permission, and a foreground notification to display real-time subtitles over YouTube, TikTok, or any app.</string>
+    <string name="perm_label_audio">Microphone (RECORD_AUDIO)</string>
+    <string name="perm_label_overlay">Display Over Other Apps (SYSTEM_ALERT_WINDOW)</string>
+    <string name="perm_label_notifications">Foreground Notification (POST_NOTIFICATIONS)</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_required">Required</string>
+
+    <string name="toast_enable_overlay_setting">Allow Subline to display over other apps, then return.</string>
+    <string name="toast_tile_added">Subline Quick Settings tile added.</string>
+    <string name="toast_tile_exists">Subline tile is already in Quick Settings.</string>
+
+    <string name="cd_drag_pill">Drag floating control pill</string>
+    <string name="cd_start_listening">Start live microphone</string>
+    <string name="cd_stop_listening">Stop live microphone</string>
+    <string name="cd_cycle_language">Switch subtitle language mode</string>
+    <string name="cd_break_sentence">Break sentence onto new line</string>
+    <string name="cd_clear_captions">Clear active subtitles</string>
+    <string name="cd_move_subtitles">Reposition subtitle height</string>
+    <string name="cd_close_overlay">Close floating overlay</string>
+</resources>

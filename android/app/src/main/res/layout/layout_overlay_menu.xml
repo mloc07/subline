@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bubbleMenu"
+    android:layout_width="132dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_bubble_menu"
+    android:elevation="10dp"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <TextView
+        android:id="@+id/menuBtnMic"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="Tạm dừng"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/menuBtnLang"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="Chế độ: EN+VI"
+        android:textColor="#E2E8F0"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/menuBtnBreak"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="Ngắt câu"
+        android:textColor="#E2E8F0"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/menuBtnClear"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="Xóa phụ đề"
+        android:textColor="#E2E8F0"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/menuBtnMove"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="Chỉnh độ cao"
+        android:textColor="#93C5FD"
+        android:textSize="12sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="#26FFFFFF" />
+
+    <TextView
+        android:id="@+id/menuBtnClose"
+        android:layout_width="match_parent"
+        android:layout_height="36dp"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:text="Đóng Subline"
+        android:textColor="#FCA5A5"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

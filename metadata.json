@@ -1,0 +1,6 @@
+{
+  "name": "Subline",
+  "description": "Real-time English to Vietnamese live captioning and transparent broadcast subtitle overlay powered by Gemini Live.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayPillRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_floating_pill"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="8dp"
+    android:paddingTop="5dp"
+    android:paddingEnd="8dp"
+    android:paddingBottom="5dp">
+
+    <!-- Drag handle + live connection status indicator -->
+    <LinearLayout
+        android:id="@+id/pillDragHandle"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:contentDescription="@string/cd_drag_pill"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="6dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_drag_handle" />
+
+        <View
+            android:id="@+id/pillStatusDot"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="4dp"
+            android:background="@drawable/bg_status_dot" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="6dp"
+        android:background="#26FFFFFF" />
+
+    <!-- Mic Start/Stop -->
+    <ImageButton
+        android:id="@+id/pillBtnMic"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/bg_pill_mic_idle"
+        android:contentDescription="@string/cd_start_listening"
+        android:padding="7dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_mic" />
+
+    <!-- Language display mode cycle (EN+VI / VI / EN) -->
+    <TextView
+        android:id="@+id/pillBtnLang"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_marginStart="5dp"
+        android:background="@drawable/bg_pill_chip"
+        android:contentDescription="@string/cd_cycle_language"
+        android:gravity="center"
+        android:minWidth="46dp"
+        android:paddingStart="9dp"
+        android:paddingEnd="9dp"
+        android:text="EN+VI"
+        android:textColor="#F8FAFC"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <!-- Break Sentence -->
+    <ImageButton
+        android:id="@+id/pillBtnBreak"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_pill_icon_btn"
+        android:contentDescription="@string/cd_break_sentence"
+        android:padding="6dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_break_line" />
+
+    <!-- Clear active subtitles -->
+    <ImageButton
+        android:id="@+id/pillBtnClear"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="3dp"
+        android:background="@drawable/bg_pill_icon_btn"
+        android:contentDescription="@string/cd_clear_captions"
+        android:padding="6dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_clear" />
+
+    <!-- Move lower-third subtitle height -->
+    <ImageButton
+        android:id="@+id/pillBtnMove"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="3dp"
+        android:background="@drawable/bg_pill_icon_btn"
+        android:contentDescription="@string/cd_move_subtitles"
+        android:padding="6dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_move_vertical" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginEnd="5dp"
+        android:background="#26FFFFFF" />
+
+    <!-- Close Floating Overlay -->
+    <ImageButton
+        android:id="@+id/pillBtnClose"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:background="@drawable/bg_pill_icon_btn"
+        android:contentDescription="@string/cd_close_overlay"
+        android:padding="6dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_close" />
+
+</LinearLayout>
